@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="sky" cx="62%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#111d38" />
+      <stop offset="55%" stop-color="#070c18" />
+      <stop offset="100%" stop-color="#050811" />
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.7" />
+      <stop offset="35%" stop-color="#38bdf8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="streak" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="40%" stop-color="#38bdf8" stop-opacity="0.25" />
+      <stop offset="78%" stop-color="#bae6fd" stop-opacity="0.82" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="tailAmber" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0" />
+      <stop offset="65%" stop-color="#fbbf24" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#fef3c7" stop-opacity="0.7" />
+    </linearGradient>
+    <clipPath id="round">
+      <rect x="0" y="0" width="512" height="512" rx="112" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="512" height="512" fill="url(#sky)" />
+
+    <!-- Subtle starfield -->
+    <circle cx="96" cy="112" r="2.5" fill="#e2e8f0" opacity="0.6" />
+    <circle cx="164" cy="78" r="1.8" fill="#cbd5e1" opacity="0.45" />
+    <circle cx="242" cy="134" r="2" fill="#e0f2fe" opacity="0.5" />
+    <circle cx="428" cy="242" r="2.4" fill="#e2e8f0" opacity="0.5" />
+    <circle cx="386" cy="370" r="2" fill="#bae6fd" opacity="0.45" />
+    <circle cx="144" cy="248" r="1.6" fill="#cbd5e1" opacity="0.4" />
+    <circle cx="298" cy="406" r="1.8" fill="#e2e8f0" opacity="0.35" />
+    <circle cx="412" cy="96" r="1.6" fill="#fde68a" opacity="0.5" />
+
+    <!-- Subtle alpine ridge silhouette -->
+    <path d="M0 438 L78 386 L152 422 L236 368 L334 424 L424 378 L512 432 L512 512 L0 512 Z" fill="#03050b" opacity="0.95" />
+    <path d="M0 456 Q160 444 256 456 T512 456 L512 512 L0 512 Z" fill="#060d1c" opacity="0.8" />
+
+    <!-- Meteor ambient glow -->
+    <circle cx="348" cy="166" r="118" fill="url(#halo)" />
+
+    <!-- Secondary warm ablation wake -->
+    <line x1="112" y1="352" x2="342" y2="172" stroke="url(#tailAmber)" stroke-width="18" stroke-linecap="round" opacity="0.6" />
+
+    <!-- Primary ionized shooting star trail -->
+    <path d="M92 368 L348 166" stroke="url(#streak)" stroke-width="26" stroke-linecap="round" opacity="0.32" />
+    <path d="M128 340 L348 166" stroke="url(#streak)" stroke-width="12" stroke-linecap="round" opacity="0.95" />
+    <path d="M196 286 L348 166" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" opacity="0.95" />
+
+    <!-- Ablation sparks -->
+    <circle cx="176" cy="306" r="3" fill="#fde68a" opacity="0.8" />
+    <circle cx="218" cy="284" r="2.6" fill="#bae6fd" opacity="0.85" />
+    <circle cx="244" cy="240" r="2.2" fill="#ffffff" opacity="0.7" />
+    <circle cx="272" cy="242" r="3.2" fill="#fbbf24" opacity="0.75" />
+    <circle cx="142" cy="346" r="2" fill="#7dd3fc" opacity="0.6" />
+
+    <!-- Incandescent bolide head & diffraction spike -->
+    <path d="M348 124 L353 161 L390 166 L353 171 L348 208 L343 171 L306 166 L343 161 Z" fill="#e0f2fe" opacity="0.9" />
+    <circle cx="348" cy="166" r="19" fill="#ffffff" />
+    <circle cx="348" cy="166" r="26" fill="#7dd3fc" opacity="0.35" />
+
+    <!-- Subtle hairline border -->
+    <rect x="2" y="2" width="508" height="508" rx="110" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="4" />
+  </g>
+</svg>

@@ -1,5 +1,6 @@
 import { SlidersHorizontal, X } from 'lucide-react';
 import { SHOWER_ORDER, SHOWER_PRESETS, type ShowerPresetId } from '../physics/types';
+import { PWAInstallButton } from './PWAInstallButton';
 
 interface HeaderProps {
   activePreset: ShowerPresetId;
@@ -55,21 +56,24 @@ export function Header({
         })}
       </nav>
 
-      {/* Zone 3: Single primary action */}
-      <button
-        type="button"
-        onClick={onToggleDrawer}
-        aria-expanded={drawerOpen}
-        aria-controls="physics-control-drawer"
-        className={`pointer-events-auto inline-flex items-center gap-2 px-4 py-2 text-xs font-medium tracking-[0.02em] rounded-lg border whitespace-nowrap shrink-0 transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400/60 ${
-          drawerOpen
-            ? 'bg-white text-slate-950 border-white hover:bg-slate-200'
-            : 'bg-[#080d1a]/65 text-slate-100 border-white/15 hover:bg-white/12 hover:border-white/25 backdrop-blur-md'
-        }`}
-      >
-        {drawerOpen ? <X className="h-3.5 w-3.5" /> : <SlidersHorizontal className="h-3.5 w-3.5" />}
-        <span>{drawerOpen ? 'Close' : 'Controls'}</span>
-      </button>
+      {/* Zone 3: Install + primary controls trigger */}
+      <div className="pointer-events-auto flex items-center gap-2 shrink-0">
+        <PWAInstallButton variant="header" />
+        <button
+          type="button"
+          onClick={onToggleDrawer}
+          aria-expanded={drawerOpen}
+          aria-controls="physics-control-drawer"
+          className={`inline-flex items-center gap-2 px-4 py-2 text-xs font-medium tracking-[0.02em] rounded-lg border whitespace-nowrap shrink-0 transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400/60 cursor-pointer ${
+            drawerOpen
+              ? 'bg-white text-slate-950 border-white hover:bg-slate-200'
+              : 'bg-[#080d1a]/65 text-slate-100 border-white/15 hover:bg-white/12 hover:border-white/25 backdrop-blur-md'
+          }`}
+        >
+          {drawerOpen ? <X className="h-3.5 w-3.5" /> : <SlidersHorizontal className="h-3.5 w-3.5" />}
+          <span>{drawerOpen ? 'Close' : 'Controls'}</span>
+        </button>
+      </div>
     </header>
   );
 }

@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ControlDrawer, type DrawerTab } from './components/ControlDrawer';
 import { Header } from './components/Header';
+import { OfflineIndicator } from './components/OfflineIndicator';
 import { TelemetryStrip } from './components/TelemetryStrip';
 import { BolideEngine } from './physics/engine';
 import {
@@ -377,6 +378,8 @@ export default function App() {
         onSelectPreset={handleSelectPreset}
         onToggleDrawer={handleToggleDrawer}
       />
+
+      <OfflineIndicator />
 
       <TelemetryStrip
         telemetry={telemetry}

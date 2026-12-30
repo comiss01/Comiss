@@ -1,0 +1,36 @@
+{
+  "id": "/",
+  "name": "Bolide — Shooting Star Physics",
+  "short_name": "Bolide",
+  "description": "Launch shooting stars with realistic atmospheric physics, glowing spectral particle trails, and wind-sheared ionization trains. Pilot your fighter jet by hand or cursor through 6 evolving night skies, battle distinct enemy classes, unleash chain lightning strikes, upgrade weapons and shields, and play offline anytime.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#050811",
+  "background_color": "#050811",
+  "prefer_related_applications": false,
+  "categories": ["games", "entertainment", "education"],
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
